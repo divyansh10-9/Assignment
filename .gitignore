@@ -1,0 +1,23 @@
+# Python cache files (generated automatically)
+__pycache__/
+*.pyc
+
+# Virtual Environment (Very Important - Do not upload this!)
+plivoenv/
+venv/
+env/
+.env
+
+# The Data folder (Since it can be regenerated using generate_data.py)
+data/
+
+# The Output folder (Contains the huge pytorch_model.bin)
+out/
+
+# IDE settings (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db

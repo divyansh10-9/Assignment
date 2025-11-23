@@ -1,0 +1,11 @@
+torch
+numpy
+scikit-learn
+transformers
+tokenizers
+seqeval
+tqdm
+ujson
+faker
+psutil
+datasets
